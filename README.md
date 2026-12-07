@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hey, I'm Nishan Mandal 👋
+# Hey, I'm Nishant Mandal 👋
 
 ### Aspiring Software Developer | BSc CSIT Student
 
