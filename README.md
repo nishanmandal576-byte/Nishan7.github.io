@@ -1,73 +1,59 @@
 
-<div align="center">
+<h1 align="center">Hey 👋, I'm Nishan</h1>
+<h3 align="center">CSIT Student | Aspiring Software Developer</h3>
 
-# Nishan Mandal
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Learning+Programming;Building+My+Future+in+Tech" />
+</p>
 
-### Computer Science Student | Aspiring Software Developer
-
-Building practical skills through code, curiosity, and consistency.
-
-[GitHub](https://github.com/YOUR_USERNAME) · [Portfolio](https://YOUR_USERNAME.github.io) · [Email](mailto:YOUR_EMAIL)
-
-</div>
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blue&style=flat" />
+  </a>
+</p>
 
 ---
 
-## About Me
+## 🚀 About Me
 
 - 🎓 BSc CSIT Student
-- 💻 Interested in Software Development
-- 🌱 Currently learning C, Python, HTML, CSS and JavaScript
-- 🔍 Exploring Backend Development and Artificial Intelligence
-- 🎯 Focused on building real-world projects and improving problem-solving skills
+- 💻 Learning Programming and Software Development
+- 🌱 Currently exploring C, Python, HTML, CSS and JavaScript
+- 🎯 Goal: Become a Professional Software Developer
+- ⚡ Interested in AI, Technology and Backend Development
 
 ---
 
-## Technical Skills
+## 🛠️ Tech Stack
 
-**Languages**
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Web Technologies**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,git,github,vscode" />
+</p>
 
 ---
 
-## Featured Projects
+## 📊 GitHub Statistics
 
-| Project | Description | Technology |
-|---|---|---|
-| Student Management System | Student records and results | C |
-| Personal Portfolio | Personal developer website | HTML, CSS, JS |
-| Restaurant Menu System | Menu-driven application | C |
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
 
----
-
-## GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent" />
-
-</div>
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-<div align="center">
+## 🌐 Connect With Me
 
-*Learning continuously. Building consistently.*
+<p align="left">
+<a href="https://Instagram.com/nishan._20">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
-</div>
+---
+
+<p align="center">
+  <b>“Building skills today, creating the future tomorrow.”</b>
+</p>
